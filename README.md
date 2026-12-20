@@ -1,6 +1,8 @@
 # Tandoory Tales — Interactive Digital Menu
 
-**Live website:** https://poplu2525.github.io/tandoory-tales-menu/
+**Current GitHub Pages address:** https://sharma-labs-2525.github.io/tandoory-tales-menu/
+
+**Printed QR-code note:** Older QR codes point to `https://poplu2525.github.io/tandoory-tales-menu/`. That URL depends on the previous GitHub username `poplu2525`. Updating this repository does not redirect the old `github.io` hostname. To restore the existing QR codes, the account must recover the old username (if available) and republish Pages under it.
 
 A mobile-first, bilingual (English / Hindi) digital menu for **Tandoory Tales**, Best Mega Mall, Rohini Sector 24, Delhi.
 
@@ -20,7 +22,7 @@ A mobile-first, bilingual (English / Hindi) digital menu for **Tandoory Tales**,
 
 ## Updating
 
-Edit **index.html** in the GitHub web interface, then commit the change to `main`. GitHub Pages republishes at the *same URL*, so the printed menu QR does **not** need to change.
+Edit **index.html** in the GitHub web interface, then commit the change to `main`. GitHub Pages republishes at the same URL **only while the GitHub username and repository slug remain unchanged**. Renaming the account changes the GitHub Pages hostname and can break printed QR codes.
 
 In the JavaScript section at the bottom:
 - `sections` contains each menu item, its English/Hindi name, half/full price, preparation category, flavour profile, and image key.
